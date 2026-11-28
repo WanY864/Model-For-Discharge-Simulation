@@ -1,0 +1,21 @@
+{
+  "seed": 7,
+  "n_samples": 8000,
+  "robust_independent_rng": true,
+  "medium_list": [
+    "Insulator",
+    "Gas insulation",
+    "Liquid insulation"
+  ],
+  "categories": [
+    "Electrical strength 1",
+    "Electrical strength 2",
+    "Electrical strength 3",
+    "Electrical strength 4"
+  ],
+  "outputs": {
+    "raw_csv": "Figure4_phys_raw_forward.csv",
+    "calibrated_csv": "Figure4_phys_calibrated_data.csv",
+    "png": "Figure4_phys_calibrated.png"
+  }
+}
